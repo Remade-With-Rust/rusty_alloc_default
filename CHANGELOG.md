@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.7](https://github.com/Remade-With-Rust/rusty_alloc_default/compare/v0.1.6...v0.1.7) - 2026-12-05
+
+### Other
+
+- 1,261 active installs
+- 1,254 active installs
+- 1,151 active installs
+
 ## [0.1.6](https://github.com/Remade-With-Rust/rusty_alloc_default/compare/v0.1.5...v0.1.6) - 2026-11-23
 
 ### Other
